@@ -56,4 +56,6 @@ for item in advice:
 # おまけ機能：お出かけ準備完了ボタン
 if st.button("準備完了！いってきます"):
     st.balloons()
-    st.confetti() # 紙吹雪（新しい演出！）
+if st.button("準備完了！いってきます"):
+    st.balloons()
+    # st.confetti()  ←ここを消すか、#をつければOK！
