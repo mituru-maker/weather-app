@@ -53,9 +53,6 @@ st.success(f"今日の診断結果 {icon}")
 for item in advice:
     st.write(item)
 
-# おまけ機能：お出かけ準備完了ボタン
+# おまけ機能：お出かけ準備完了ボタン（これ1つだけにします）
 if st.button("準備完了！いってきます"):
     st.balloons()
-if st.button("準備完了！いってきます"):
-    st.balloons()
-    # st.confetti()  ←ここを消すか、#をつければOK！
