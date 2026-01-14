@@ -23,6 +23,36 @@ st.markdown("""
         border-radius: 15px;
         box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     }
+    
+    /* 目的地のサジェスチョン機能 */
+    .place-suggestion {
+        background-color: #f5f5f5;
+        padding: 5px;
+        border-radius: 5px;
+        margin-top: 5px;
+    }
+    
+    /* アドバイスをもっとわかりやすくするためのカテゴリ分け */
+    .indoor-category {
+        background-color: #f5f5f5;
+        padding: 5px;
+        border-radius: 5px;
+        margin-top: 5px;
+    }
+    
+    .outdoor-category {
+        background-color: #f5f5f5;
+        padding: 5px;
+        border-radius: 5px;
+        margin-top: 5px;
+    }
+    
+    .shopping-category {
+        background-color: #f5f5f5;
+        padding: 5px;
+        border-radius: 5px;
+        margin-top: 5px;
+    }
     </style>
     """, unsafe_allow_html=True)
 
